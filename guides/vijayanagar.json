@@ -1,0 +1,1123 @@
+{
+  "nation": "Vijayanagar",
+  "patch": "1.36",
+  "summary": "EU4 1.36, 1444 to 1512.",
+  "video": {
+    "id": "iiDKpsALZLQ",
+    "title": "EU4 1.36 Vijayanagar Guide - The MOST UNDERRATED GREAT POWER In EU4",
+    "channel": "The Red Hawk"
+  },
+  "panels": [
+    {
+      "title": "Vijayanagar, all game",
+      "items": [
+        {
+          "label": "Nayankara System",
+          "text": "Your semi-unique tier 1 reform: +15% national manpower and +100% vassal force limit contribution. It's why subjects pay off so well for you."
+        },
+        {
+          "label": "Small guys, big guy, repeat",
+          "text": "Wipe out a few small nations, then hit one big one, then go back to the small ones. Against big coastal nations take the coastline first, and stop at about 50 aggressive expansion."
+        },
+        {
+          "label": "Always have diplo-vassals",
+          "text": "Check Influence actions, Offer Vassalization for nations that would accept. Vassalize ones you don't border yet, and ones whose cores you can reconquer. About 4 subjects at a time is fine."
+        },
+        {
+          "label": "Jain loans",
+          "text": "Indebted to the Jains gives cheap loans. Keep taking them, build, pay them off, then take bigger ones. Without them your economy won't scale."
+        },
+        {
+          "label": "Lower autonomy",
+          "text": "Lower autonomy everywhere you can from the 1460s, and again every 15 to 20 years. You'll fight some rebels, but it helps the economy a lot."
+        }
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "name": "Day one setup",
+      "era": "11 Nov 1444",
+      "jump": "1444",
+      "intro": "Everything here happens before you unpause. You start with less than 30% crownland and four Indian estates.",
+      "loadout": {
+        "tech": 0,
+        "note": "",
+        "have": []
+      },
+      "groups": [
+        {
+          "name": "Estates",
+          "ordered": true,
+          "steps": [
+            {
+              "text": "Summon the Diet",
+              "note": "Pick whichever agenda suits you",
+              "date": "Nov 1444",
+              "t": 185
+            },
+            {
+              "text": "Brahmins: Brahmin Governance, Brahmin Leadership, Religious Diplomats, Brahmins Education",
+              "date": "Nov 1444",
+              "t": 200
+            },
+            {
+              "text": "Marathas: Primacy of the Marathas, Recruit Maratha Drillmasters, Increased Levies",
+              "date": "Nov 1444",
+              "t": 210
+            },
+            {
+              "text": "Jains: Indebted to the Jains",
+              "note": "Not Jain Political Control yet, you don't have the crownland",
+              "date": "Nov 1444",
+              "t": 220
+            },
+            {
+              "text": "Vaishyas: Vaishya Advisory Board, Patronage of the Arts",
+              "date": "Nov 1444",
+              "t": 225
+            },
+            {
+              "chain": [
+                "Seize land",
+                "Jains: Jain Political Control"
+              ],
+              "note": "For the +1 diplo power",
+              "date": "Nov 1444",
+              "t": 230
+            }
+          ]
+        },
+        {
+          "name": "Religion",
+          "ordered": false,
+          "steps": [
+            {
+              "text": "Deity: Shiva",
+              "note": "-10% core creation cost and -5% AE impact. All of them are good depending on what you're doing",
+              "date": "Nov 1444",
+              "t": 238
+            }
+          ]
+        },
+        {
+          "name": "Advisors (level 1)",
+          "ordered": false,
+          "steps": [
+            {
+              "text": "Admin: any",
+              "note": "Take the half-cost stability discount one if you have him. You can afford to lose a little money",
+              "date": "Nov 1444",
+              "t": 245
+            },
+            {
+              "text": "Diplo: diplomatic reputation or improve relations",
+              "note": "He took diplo rep",
+              "date": "Nov 1444",
+              "t": 260
+            },
+            {
+              "text": "Mil: discipline, manpower or fort defense",
+              "note": "He had none of those at level 1 and took land force limit",
+              "date": "Nov 1444",
+              "t": 265
+            }
+          ]
+        },
+        {
+          "name": "Diplomacy",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "Rivals",
+              "text": "Rival whoever rivaled you",
+              "note": "For him: Bahmanis, Gujarat and Orissa",
+              "date": "Nov 1444",
+              "t": 275
+            },
+            {
+              "text": "Spy networks on two southern neighbours",
+              "note": "Doesn't matter which. He picked Mysore and Madurai",
+              "date": "Nov 1444",
+              "t": 285
+            },
+            {
+              "chain": [
+                "Find a Bahmanis rival up north (Jaunpur or Gujarat for him)",
+                "Improve relations",
+                "Ally"
+              ],
+              "note": "If no Bahmanis rival will ally you, ally any medium to strong nation up north you won't fight soon",
+              "date": "Nov 1444",
+              "t": 300
+            }
+          ]
+        },
+        {
+          "name": "Army and navy",
+          "ordered": false,
+          "steps": [
+            {
+              "text": "Light ships: Protect Trade in Coromandel, go home during war",
+              "date": "Dec 1444",
+              "t": 335
+            },
+            {
+              "chain": [
+                "Send both armies to Vijayanagar",
+                "Delete two cavalry regiments",
+                "Hire the Free Company"
+              ],
+              "note": "The cavalry costs a lot and you don't need it yet",
+              "date": "Dec 1444",
+              "t": 340
+            },
+            {
+              "text": "Lower army maintenance, turn off forts",
+              "note": "While you wait on the spy networks",
+              "date": "Dec 1444",
+              "t": 350
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The southern minors",
+      "era": "1445 to Feb 1452",
+      "jump": "1445",
+      "intro": "Clear out the small nations in the south in two or three wars. Leave Kotte and Kandy, they're almost always allied to the Bahmanis.",
+      "loadout": {
+        "tech": 3,
+        "note": "",
+        "have": [
+          "An ally up north (Bengal for him)",
+          "Spy networks on two southern neighbours",
+          "Level 1 admin, diplo and mil advisors"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Setup",
+          "ordered": false,
+          "steps": [
+            {
+              "text": "Focus admin tech",
+              "note": "You'll conquer a lot early and can't fall behind on admin",
+              "date": "Jul 1445",
+              "t": 360
+            },
+            {
+              "text": "General event: take the general",
+              "date": "Jul 1445",
+              "t": 370
+            },
+            {
+              "text": "Ally whoever up north will accept",
+              "note": "Jaunpur started disliking him, so he allied Bengal instead",
+              "date": "Jul 1445",
+              "t": 375
+            },
+            {
+              "text": "Break the starting alliance with Andhra",
+              "note": "Once you have an ally up north",
+              "date": "Jul 1445",
+              "t": 385
+            },
+            {
+              "chain": [
+                "Influence actions, Offer Vassalization: find nations north of the Bahmanis that would accept",
+                "Improve relations",
+                "Diplo-vassalize"
+              ],
+              "note": "They'd be annexed by someone else before you reach them. He got Baglana",
+              "date": "Aug 1445",
+              "t": 395
+            }
+          ]
+        },
+        {
+          "name": "First war",
+          "ordered": true,
+          "steps": [
+            {
+              "who": "Get ready",
+              "chain": [
+                "Get a claim from the spy network",
+                "Raise army maintenance",
+                "Turn forts back on",
+                "Put the event general in charge, or recruit one"
+              ],
+              "date": "May 1446",
+              "t": 425
+            },
+            {
+              "text": "Declare on the neighbour you spied on",
+              "note": "He hit Mysore and their ally Venad. Fighting two to four of them at once is fine, these wars are easy",
+              "date": "May 1446",
+              "t": 445
+            },
+            {
+              "text": "Full annex everyone you fought",
+              "date": "May 1446",
+              "t": 465
+            }
+          ]
+        },
+        {
+          "name": "The rest of the south",
+          "ordered": true,
+          "steps": [
+            {
+              "chain": [
+                "Spy on the next targets",
+                "Core what you took",
+                "Declare"
+              ],
+              "note": "He declared on Kochin, not Calicut, because Orissa would have joined for Calicut",
+              "date": "Jan 1450",
+              "t": 480
+            },
+            {
+              "text": "Once you have a second vassal: give the Marathas their subject rights privilege",
+              "note": "Name from the captions, not confirmed on screen",
+              "date": "Jan 1450",
+              "t": 485
+            },
+            {
+              "text": "Full annex both",
+              "date": "Mar 1451",
+              "t": 515
+            },
+            {
+              "text": "Declare on Madurai right away if Andhra is busy",
+              "note": "Their ally Andhra couldn't join because the Bahmanis had declared on them. This can happen after you break your Andhra alliance",
+              "date": "Mar 1451",
+              "t": 520
+            },
+            {
+              "text": "Full annex Madurai",
+              "note": "He had an event Pretender revolt during the war",
+              "date": "Jul 1451",
+              "t": 560
+            }
+          ]
+        },
+        {
+          "name": "Economy",
+          "ordered": false,
+          "steps": [
+            {
+              "text": "Diplo tech 4: marketplaces in every province with more than 2 trade power",
+              "note": "Lots of centers of trade and estuaries all over India",
+              "date": "Jul 1451",
+              "t": 540
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "First war with the Bahmanis",
+      "era": "Feb 1452 to Jan 1458",
+      "jump": "1452",
+      "intro": "Your main rival. They're usually worn down by a war or two and almost never ally anyone strong besides Kotte and Kandy.",
+      "loadout": {
+        "tech": 4,
+        "note": "",
+        "have": [
+          "The southern minors annexed (Kotte and Kandy left)",
+          "Marketplaces in your trade provinces",
+          "One or two diplo-vassals up north"
+        ]
+      },
+      "groups": [
+        {
+          "name": "In order",
+          "ordered": true,
+          "steps": [
+            {
+              "text": "Spy network on the Bahmanis",
+              "note": "Not for claims, you already have cores. It speeds up sieges",
+              "date": "Feb 1452",
+              "t": 585
+            },
+            {
+              "text": "Build up the economy while you wait",
+              "date": "Nov 1454",
+              "t": 600
+            },
+            {
+              "text": "Declare: reconquest of one of your cores. Call allies if they'll come",
+              "note": "Bengal wouldn't join for him because they were in another war",
+              "date": "Nov 1454",
+              "t": 640
+            },
+            {
+              "text": "Separate peace with Kotte",
+              "note": "Makes them break their alliance with the Bahmanis",
+              "date": "Nov 1454",
+              "t": 650
+            },
+            {
+              "who": "Peace",
+              "chain": [
+                "Your three cores",
+                "Their capital and the province next to it (about 40 AE)",
+                "One or two more provinces, up to about 50 AE",
+                "War reparations, no money"
+              ],
+              "note": "AE from the Bahmanis matters less since they're the only Shia nation in India",
+              "date": "Jan 1458",
+              "t": 665
+            },
+            {
+              "text": "The Battle for Raichur mission",
+              "note": "+50 mil power and permanent claims",
+              "date": "Jan 1458",
+              "t": 695
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Renaissance, Kotte and the Maldives",
+      "era": "Jan 1458 to Aug 1467",
+      "jump": "1458",
+      "intro": "A breather after the Bahmanis. Spawn the Renaissance, annex your first subject and finish the south.",
+      "loadout": {
+        "tech": 4,
+        "note": "Don't fight northern nations while you're a mil tech behind them.",
+        "have": [
+          "Tech 4 in every category",
+          "Bahmanis capital taken, about 50 AE",
+          "Kotte's alliance with the Bahmanis broken"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Reforms",
+          "ordered": false,
+          "steps": [
+            {
+              "text": "Tier 2 reform: Empower the Polygars",
+              "note": "-5% death cost, +10% infantry combat ability. Strengthen Noble Privileges if manpower is a problem, Compromise with the Nobility for a middle ground",
+              "date": "Jan 1458",
+              "t": 740
+            },
+            {
+              "text": "First ability: Justified Wars",
+              "note": "The captions call it a 'stage ability'. The menu wasn't shown",
+              "date": "Jun 1461",
+              "t": 915
+            }
+          ]
+        },
+        {
+          "name": "Renaissance",
+          "ordered": true,
+          "steps": [
+            {
+              "chain": [
+                "Encourage Development edict in Tanjore",
+                "Develop Tanjore to 15",
+                "Expand infrastructure",
+                "Keep developing until the Renaissance spawns"
+              ],
+              "note": "Level 2 center of trade, farmlands and cloth, so it's one of the cheapest provinces to develop. He got it to 36 dev. Also ticks the large city age objective",
+              "date": "Mar 1458",
+              "t": 780
+            }
+          ]
+        },
+        {
+          "name": "Estates and subjects",
+          "ordered": false,
+          "steps": [
+            {
+              "text": "Marathas: Integration Policy once 10 years have passed",
+              "date": "Mar 1458",
+              "t": 830
+            },
+            {
+              "text": "Annex Jaffna, and any other subject you border that you've had for 10 years",
+              "note": "Otherwise annex northern vassals once you border them",
+              "date": "Apr 1458",
+              "t": 840
+            },
+            {
+              "text": "Diplo-vassalize nations you can reconquer cores for",
+              "note": "He got Telingana and a former Bahmanis vassal",
+              "date": "Jun 1461",
+              "t": 895
+            }
+          ]
+        },
+        {
+          "name": "Wars",
+          "ordered": true,
+          "steps": [
+            {
+              "text": "Spy network on Kotte",
+              "date": "Apr 1458",
+              "t": 855
+            },
+            {
+              "text": "Delete forts in the south you don't need",
+              "note": "Keep the northern ones",
+              "date": "Apr 1458",
+              "t": 865
+            },
+            {
+              "text": "Declare on Kotte when the truce ends",
+              "note": "Or the Maldives, or someone up north. Whoever is easiest",
+              "date": "Jun 1461",
+              "t": 905
+            },
+            {
+              "text": "Full annex Kotte",
+              "date": "Jan 1464",
+              "t": 935
+            },
+            {
+              "text": "Lower autonomy everywhere",
+              "date": "Jan 1464",
+              "t": 940
+            },
+            {
+              "chain": [
+                "Spy on the Maldives",
+                "Declare",
+                "Full annex"
+              ],
+              "date": "Jan 1464",
+              "t": 950
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Orissa and the end of the Bahmanis",
+      "era": "Aug 1467 to Feb 1478",
+      "jump": "1467",
+      "intro": "With the south done, push north into the nations you border, most likely Orissa or Gujarat.",
+      "loadout": {
+        "tech": 5,
+        "note": "He had mil tech 5 before hitting Orissa.",
+        "have": [
+          "Tier 2 reform (Empower the Polygars, or Strengthen Noble Privileges for manpower)",
+          "Renaissance spawned in Tanjore",
+          "Kotte and the Maldives annexed"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Orissa",
+          "ordered": true,
+          "steps": [
+            {
+              "wait": true,
+              "text": "Orissa is at war with someone bigger and their ally won't defend them",
+              "note": "Bengal was fighting them for him",
+              "date": "Aug 1467",
+              "t": 975
+            },
+            {
+              "text": "Declare: reconquest for a subject's cores (Telingana for him), else conquest",
+              "date": "Aug 1467",
+              "t": 1000
+            },
+            {
+              "who": "Peace",
+              "chain": [
+                "Your subject's cores back",
+                "Coastal provinces in the Coromandel node",
+                "War reparations"
+              ],
+              "note": "Coastline first. War reparations count toward a mission. Same plan if your target is Gujarat",
+              "date": "Aug 1471",
+              "t": 1115
+            }
+          ]
+        },
+        {
+          "name": "Renaissance and ideas",
+          "ordered": true,
+          "steps": [
+            {
+              "text": "Hold your points until you embrace the Renaissance",
+              "date": "Aug 1467",
+              "t": 965
+            },
+            {
+              "chain": [
+                "Take a regular loan to pay off an old Jain loan",
+                "Take new Jain loans",
+                "Embrace the Renaissance"
+              ],
+              "note": "It's late because you're big. Do it whenever you can",
+              "date": "Sep 1468",
+              "t": 1030
+            },
+            {
+              "text": "Admin tech 5: Quality ideas",
+              "note": "Stacks with your infantry combat ability (+30% with the Polygars). Good naval bonuses too",
+              "date": "Sep 1468",
+              "t": 1055
+            }
+          ]
+        },
+        {
+          "name": "Bahmanis again",
+          "ordered": true,
+          "steps": [
+            {
+              "text": "Governing capacity privilege to your least influential estate",
+              "note": "Governing capacity is tight until admin tech 8. It costs crownland but you need it",
+              "date": "Feb 1473",
+              "t": 1150
+            },
+            {
+              "chain": [
+                "Core what you took from Orissa",
+                "Declare on the Bahmanis (reconquest for a subject's core works)"
+              ],
+              "date": "Feb 1473",
+              "t": 1165
+            },
+            {
+              "text": "Full annex the Bahmanis",
+              "note": "If nobody else fought them in your game, it takes a couple of wars",
+              "date": "Jul 1474",
+              "t": 1190
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gujarat and the coast",
+      "era": "Feb 1478 to Jan 1487",
+      "jump": "1478",
+      "intro": "Small nations, then Gujarat, then small nations again. Diplo-vassalize along the way.",
+      "loadout": {
+        "tech": 5,
+        "note": "",
+        "have": [
+          "Quality ideas (first idea group)",
+          "Renaissance embraced",
+          "Bahmanis gone"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Ideas and reforms",
+          "ordered": false,
+          "steps": [
+            {
+              "text": "Admin tech 7: Trade ideas",
+              "note": "The Quality and Trade policy gives +15% trade efficiency. You'll want to control Gujarat, Doab, Bengal, Deccan and Coromandel, and later nodes from Persia to Indochina",
+              "date": "Feb 1478",
+              "t": 1210
+            },
+            {
+              "text": "Tier 3 reform: Representatives of the Crown",
+              "note": "+25% tax from vassals and marches and more vassal force limit. Not playing with subjects: Expanded Royal Court or Centralized Monarchical Bureaucracy",
+              "date": "Dec 1479",
+              "t": 1315
+            }
+          ]
+        },
+        {
+          "name": "Wars",
+          "ordered": true,
+          "steps": [
+            {
+              "text": "Full annex the small nations that broke off Orissa",
+              "date": "Nov 1478",
+              "t": 1260
+            },
+            {
+              "wait": true,
+              "text": "Gujarat's ally Jaunpur won't help them",
+              "date": "Nov 1478",
+              "t": 1270
+            },
+            {
+              "text": "Declare on Gujarat for Thana",
+              "date": "Nov 1478",
+              "t": 1305
+            },
+            {
+              "who": "Peace",
+              "chain": [
+                "Thana, so you can release Ahmednagar later",
+                "Skip the provinces Ahmednagar has cores on",
+                "Coastline",
+                "War reparations and money"
+              ],
+              "note": "Ahmednagar has cores on about 7 provinces, which you reconquer later for less AE",
+              "date": "Nov 1482",
+              "t": 1350
+            },
+            {
+              "text": "Next small nation that broke off",
+              "date": "Dec 1482",
+              "t": 1465
+            },
+            {
+              "chain": [
+                "Full annex it",
+                "Release Ahmednagar from Thana"
+              ],
+              "date": "Jul 1485",
+              "t": 1535
+            },
+            {
+              "chain": [
+                "Vassalize Orissa's ally first",
+                "Declare on Orissa when the truce ends"
+              ],
+              "note": "Malwa guaranteed them, which is fine. Fighting Malwa makes them break their Bengal alliance",
+              "date": "Jul 1485",
+              "t": 1550
+            },
+            {
+              "text": "Full annex Orissa",
+              "date": "Jan 1487",
+              "t": 1580
+            }
+          ]
+        },
+        {
+          "name": "Missions",
+          "ordered": true,
+          "steps": [
+            {
+              "text": "Spoils of War mission",
+              "note": "Development cost discount",
+              "date": "Nov 1482",
+              "t": 1410
+            },
+            {
+              "chain": [
+                "Advance to Kalyana mission",
+                "Chalukya Imperial Capital event: keep Vijayanagar as capital"
+              ],
+              "note": "Or move the capital to Bidar. Either way the capital gains about 6 dev",
+              "date": "Nov 1482",
+              "t": 1430
+            },
+            {
+              "text": "Develop the Capital mission (24 dev)",
+              "date": "Dec 1482",
+              "t": 1445
+            }
+          ]
+        },
+        {
+          "name": "Economy",
+          "ordered": false,
+          "steps": [
+            {
+              "text": "Don't annex subjects you border until admin tech 8",
+              "note": "Governing capacity",
+              "date": "Dec 1482",
+              "t": 1455
+            },
+            {
+              "text": "Workshops in provinces whose trade good is worth more than 3 ducats, one every time you have 100 ducats",
+              "note": "After marketplaces. Workshops are the most important building in India",
+              "date": "Dec 1482",
+              "t": 1475
+            },
+            {
+              "text": "Churches where they give more than 0.1 ducats",
+              "date": "Mar 1483",
+              "t": 1510
+            },
+            {
+              "text": "Barracks in grain and livestock provinces",
+              "date": "Mar 1483",
+              "t": 1525
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Courthouses and Bengal",
+      "era": "Jan 1487 to Feb 1500",
+      "jump": "1487",
+      "intro": "India is down to a few big nations. The 1490s to 1510s are when you start fighting them, with a big ally of your own.",
+      "loadout": {
+        "tech": 6,
+        "note": "",
+        "have": [
+          "Trade ideas (second idea group)",
+          "Tier 3 reform (Representatives of the Crown)",
+          "Ahmednagar released, Orissa annexed"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Economy and subjects",
+          "ordered": false,
+          "steps": [
+            {
+              "chain": [
+                "Take admin tech 8 a bit early",
+                "Courthouses everywhere"
+              ],
+              "note": "Fixes governing capacity",
+              "date": "Oct 1490",
+              "t": 1585
+            },
+            {
+              "text": "Annex the vassals you border",
+              "date": "Oct 1490",
+              "t": 1595
+            },
+            {
+              "text": "After the Bengal war: new Jain loans, lower autonomy again",
+              "date": "Dec 1495",
+              "t": 1690
+            }
+          ]
+        },
+        {
+          "name": "Bengal",
+          "ordered": true,
+          "steps": [
+            {
+              "who": "Jaunpur",
+              "text": "Ally",
+              "note": "Ally someone big if you lost or never had one. You'll need them against Bengal and Delhi",
+              "date": "Oct 1490",
+              "t": 1625
+            },
+            {
+              "chain": [
+                "Spy network on Bengal",
+                "Make sure your ally will join (Jaunpur owed him favors)",
+                "Declare on Bengal"
+              ],
+              "note": "Gujarat and Delhi joined against him. Annoying, but it has to be done",
+              "date": "Jul 1493",
+              "t": 1650
+            },
+            {
+              "text": "Peace: five coastal provinces and all their money",
+              "note": "Their provinces are highly developed, so you can't take much without angering the others",
+              "date": "Dec 1495",
+              "t": 1685
+            }
+          ]
+        },
+        {
+          "name": "Missions",
+          "ordered": true,
+          "steps": [
+            {
+              "text": "The Tamil Trade Guilds mission",
+              "note": "Needs stability, all of South Carnatic and Tanjore, and no Tamil province above 2 unrest or 50 autonomy",
+              "date": "Jan 1497",
+              "t": 1705
+            },
+            {
+              "text": "The missions after it: claims, missionary strength, goods produced, morale",
+              "date": "Jan 1497",
+              "t": 1720
+            },
+            {
+              "chain": [
+                "Develop Tondainadu to 25 if needed",
+                "Upgrade its center of trade to level 3",
+                "South Indian Trade mission"
+              ],
+              "note": "He first says Tanjore, then corrects himself and points at the Coromandel center of trade. Tondainadu is the province he devs later",
+              "date": "Sep 1499",
+              "t": 1760
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mewar, Gujarat and the Empire",
+      "era": "Feb 1500 to 1510",
+      "jump": "1500",
+      "intro": "Take the only gold mine in India, finish Ahmednagar's cores and become an Empire.",
+      "loadout": {
+        "tech": 7,
+        "note": "",
+        "have": [
+          "Courthouses everywhere",
+          "Jaunpur allied",
+          "First Bengal war done"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Mewar",
+          "ordered": true,
+          "steps": [
+            {
+              "text": "Annex the subjects that give you a border with Mewar (Idar for him)",
+              "date": "Feb 1500",
+              "t": 1775
+            },
+            {
+              "text": "Spy network on whoever owns the Mewar gold province",
+              "note": "The only gold in India, about 6 or 7 ducats a month",
+              "date": "Feb 1500",
+              "t": 1790
+            },
+            {
+              "text": "Declare on Mewar",
+              "date": "Mar 1504",
+              "t": 1805
+            },
+            {
+              "text": "Peace: the gold province and a couple more, about 50 AE, as much money as you can",
+              "date": "Mar 1504",
+              "t": 1815
+            },
+            {
+              "chain": [
+                "Full-state the gold province",
+                "Encourage Development there",
+                "Develop it to 10 production"
+              ],
+              "date": "Nov 1506",
+              "t": 1945
+            }
+          ]
+        },
+        {
+          "name": "Gujarat again",
+          "ordered": true,
+          "steps": [
+            {
+              "text": "Tier 4 reform: Maintain Balance of Power",
+              "date": "Mar 1505",
+              "t": 1825
+            },
+            {
+              "who": "Jaunpur",
+              "chain": [
+                "Get 50 favors",
+                "Send a gift if they refuse",
+                "Have them break their alliance with Gujarat"
+              ],
+              "date": "Mar 1505",
+              "t": 1835
+            },
+            {
+              "text": "Declare on Gujarat to reconquer Ahmednagar's cores",
+              "note": "Use whatever subject has cores there in your game",
+              "date": "Sep 1506",
+              "t": 1865
+            },
+            {
+              "text": "Peace: Ahmednagar's cores and the rest of Gujarat's provinces in the region",
+              "date": "Sep 1506",
+              "t": 1880
+            },
+            {
+              "text": "Invade Maharashtra mission",
+              "note": "+15% cavalry combat ability for 20 years",
+              "date": "Nov 1506",
+              "t": 1900
+            },
+            {
+              "text": "Annex Ahmednagar once they have all their cores",
+              "date": "Dec 1510",
+              "t": 1980
+            }
+          ]
+        },
+        {
+          "name": "Colonialism and the Empire",
+          "ordered": true,
+          "steps": [
+            {
+              "chain": [
+                "Encourage Development in Tondainadu",
+                "Develop it to 15",
+                "Expand infrastructure",
+                "Keep developing until Colonialism spawns"
+              ],
+              "note": "Cloth and grasslands, and the same province needs the level 3 center of trade for the mission",
+              "date": "Nov 1506",
+              "t": 1915
+            },
+            {
+              "text": "South Indian Trade mission once the center of trade is level 3",
+              "note": "Event gives diplo power and local trade power",
+              "date": "Jan 1510",
+              "t": 1955
+            },
+            {
+              "text": "City of Victory mission",
+              "note": "Event makes you an Empire, gives the capital a dev discount and yearly prestige, plus claims in Yemen",
+              "date": "Jan 1510",
+              "t": 1965
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1512 benchmarks",
+      "era": "Check your game",
+      "jump": "1512",
+      "intro": "His game when Colonialism spawned. You should own all of southern India, about half of India, and half of what Bharat needs.",
+      "loadout": {
+        "tech": 0,
+        "note": "",
+        "have": []
+      },
+      "groups": [
+        {
+          "name": "",
+          "ordered": false,
+          "steps": [
+            {
+              "text": "About 100 ducats income, 40 spent, so about +63 a month",
+              "note": "Inflation lowered, no loans, ready for new Jain loans",
+              "date": "Apr 1512",
+              "t": 2050
+            },
+            {
+              "text": "Mewar gold mine owned",
+              "date": "Apr 1512",
+              "t": 2075
+            },
+            {
+              "text": "Marketplaces in every center of trade and estuary, workshops in high-value goods provinces, courthouses everywhere",
+              "note": "Temples and army buildings in some places, with room for more",
+              "date": "Apr 1512",
+              "t": 2090
+            },
+            {
+              "text": "Main army of 24 infantry, 4 cavalry, 7 artillery (35k)",
+              "note": "He could double it and would normally have by now. About 27.5% infantry combat ability before the Invade Maharashtra bonus",
+              "date": "Apr 1512",
+              "t": 2135
+            },
+            {
+              "text": "Battle fleet of 3 heavies, 15 galleys, 10 transports, plus a small trade fleet",
+              "date": "Apr 1512",
+              "t": 2155
+            },
+            {
+              "text": "About 6 subjects, mostly ones you don't border yet",
+              "date": "Apr 1512",
+              "t": 2175
+            },
+            {
+              "text": "Empire rank, over 40% crownland, more than 100% religious unity",
+              "date": "Apr 1512",
+              "t": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Later picks",
+      "era": "After 1512",
+      "jump": "Later",
+      "intro": "Finish India, then go for Persia and Khorasan, and Burma and Indochina.",
+      "loadout": {
+        "tech": 0,
+        "note": "",
+        "have": []
+      },
+      "groups": [
+        {
+          "name": "Ideas",
+          "ordered": true,
+          "steps": [
+            {
+              "text": "Idea 3: Offensive or Defensive",
+              "note": "Quantity if you're short on manpower or rich enough for huge armies. He'd take Offensive",
+              "date": "1512",
+              "t": 2350
+            },
+            {
+              "text": "Idea 4: Economic or Infrastructure",
+              "date": "1512",
+              "t": 2365
+            }
+          ]
+        },
+        {
+          "name": "Reforms",
+          "ordered": true,
+          "steps": [
+            {
+              "text": "Tier 5: Organized Military Staff, Military Engineering or the defensive stance",
+              "note": "Skip the semi-unique Maratha Army. Names from the captions",
+              "date": "1512",
+              "t": 2390
+            },
+            {
+              "text": "Tier 6: Royal Decree. Tier 7: Meritocratic Recruitment",
+              "date": "1512",
+              "t": 2400
+            },
+            {
+              "text": "Tier 8: Empower the Burghers or Embrace Economic Theory",
+              "date": "1512",
+              "t": 2405
+            },
+            {
+              "text": "Tier 9: The Six Books of the Republic, or Social Contract if you're blobbing a lot",
+              "note": "Social Contract removes the penalties from heretic and heathen provinces",
+              "date": "1512",
+              "t": 2410
+            },
+            {
+              "text": "Tiers 10 and 11: any",
+              "date": "1512",
+              "t": 2420
+            }
+          ]
+        },
+        {
+          "name": "Direction",
+          "ordered": false,
+          "steps": [
+            {
+              "text": "Keep the rhythm: small nations, then a big one, using a big ally against the others",
+              "note": "Jaunpur helps him with Bengal and Delhi, then he turns on Jaunpur",
+              "date": "1512",
+              "t": 2210
+            },
+            {
+              "text": "Conquer the rest of India: Hindustan, Bengal, Western India, Deccan, Coromandel",
+              "date": "1512",
+              "t": 2235
+            },
+            {
+              "text": "Then Persia and Khorasan, and Burma and Indochina",
+              "note": "You can start on Persia early through Baluchistan and Fars if the north is too strong. The Aden and Zanzibar missions are optional",
+              "date": "1512",
+              "t": 2250
+            },
+            {
+              "text": "Build monuments only after buildings",
+              "note": "Some Indian monuments are useful, others not much",
+              "date": "1512",
+              "t": 2330
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

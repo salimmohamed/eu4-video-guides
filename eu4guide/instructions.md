@@ -106,3 +106,11 @@ One-off actions still go in the steps.
 - `summary` is one sentence, such as "EU4 1.36, 1444 to 1507." `patch` comes from the title or the
   narration, otherwise "unknown".
 - `video` is the id, title and channel from the top of the timeline.
+
+## Several videos for one nation
+
+- When a guide draws on more than one video, `video` is the main one and `videos` lists the rest
+  (same id, title and channel fields). A step from another video adds `"video": "<id>"`, and its `t`
+  is that video's second.
+- Take each part from the video that explains it best. When the videos follow different routes, keep
+  the main route in order and give another route its own phase ("Other route: join the HRE").

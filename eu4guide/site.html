@@ -168,11 +168,22 @@ function show(slug){
   if(!g){main.append(el("p","empty","No playbooks yet."));return}
   document.title=`${g.nation} Playbook · EU4 Playbooks`;
   const V=g.video.id,KEY=`eu4-guide-${g.slug}-v2`;let state=load(KEY);
+  // A guide can draw on several videos. Each step names its video, or uses the first.
+  const vids=[g.video,...(g.videos||[])],multi=vids.length>1,byId=Object.fromEntries(vids.map(v=>[v.id,v]));
+  const tag=v=>(v.channel.match(/\b[A-Z0-9]/g)||[v.channel[0]]).join("");
+  const vlink=v=>{const a=el("a",null,v.channel||v.title);a.href=`https://youtu.be/${v.id}`;a.target="_blank";a.rel="noopener";a.title=v.title;return a};
 
   const head=el("header","nation");head.append(el("h1",null,`${g.nation} Playbook`));
   const sub=el("p");sub.append(`${g.summary} From `);
-  const src=el("a",null,`${g.video.channel?g.video.channel+"'s":"the"} ${g.nation} guide`);src.href=`https://youtu.be/${V}`;src.target="_blank";src.rel="noopener";
-  sub.append(src,". Each step shows the in-game date it happened in the video and links to that moment.");head.append(sub);
+  if(multi){
+    sub.append(`${vids.length} ${g.nation} videos: `);
+    vids.forEach((v,i)=>{if(i)sub.append(i===vids.length-1?" and ":", ");sub.append(vlink(v),` (${tag(v)})`)});
+    sub.append(". Each step shows the in-game date it happened in its video and links to that moment.");
+  }else{
+    const src=el("a",null,`${g.video.channel?g.video.channel+"'s":"the"} ${g.nation} guide`);src.href=`https://youtu.be/${V}`;src.target="_blank";src.rel="noopener";
+    sub.append(src,". Each step shows the in-game date it happened in the video and links to that moment.");
+  }
+  head.append(sub);
   const lg=el("div","legend");
   const l1=el("span");l1.append(el("span","box"),"Do it");
   const l2=el("span");l2.append(el("span","box round"),"Wait for this to happen");
@@ -236,7 +247,9 @@ function show(slug){
         if(st.note)t.append(el("span","note",st.note));
         lab.append(cb,el("span","box"),t);
         const w=el("span","when");w.append(el("span","d",st.date));
-        const v=el("a",null,`▶ ${ts(st.t)}`);v.href=`https://youtu.be/${V}?t=${st.t}`;v.target="_blank";v.rel="noopener";v.setAttribute("aria-label",`Watch at ${ts(st.t)}`);
+        const sv=byId[st.video]||g.video;
+        const v=el("a",null,`▶ ${multi?tag(sv)+" ":""}${ts(st.t)}`);v.href=`https://youtu.be/${sv.id}?t=${st.t}`;v.target="_blank";v.rel="noopener";
+        v.setAttribute("aria-label",`Watch ${multi?sv.channel+"'s video ":""}at ${ts(st.t)}`);if(multi)v.title=sv.title;
         w.append(v);li.append(lab,w);ul.append(li);
         const it={key,chain,li,cb,ol,pi,folds:gf?[ef,gf]:[ef]};items.push(it);
         const paint=()=>{

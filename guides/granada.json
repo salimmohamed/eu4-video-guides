@@ -1,0 +1,1250 @@
+{
+  "nation": "Granada",
+  "patch": "1.37",
+  "summary": "EU4 1.37, 1444 to 1455, forming Andalusia early, plus a slower route into the HRE.",
+  "video": {
+    "id": "9mSNbD-e1cc",
+    "title": "I Restored ANDALUSIA In 6 YEARS as GRANADA in EU4 1.37",
+    "channel": "Ludi et Historia"
+  },
+  "videos": [
+    {
+      "id": "mBtJaolnUME",
+      "title": "How to Form Andalusia FAST in EU4 1.37! | Re-Reconquista achievement | Granada Guide",
+      "channel": "Will to Rule"
+    },
+    {
+      "id": "XKQ7di1YBdw",
+      "title": "The Best Granada Strategy You Didn't Know About In EU4",
+      "channel": "Cool Bonobo"
+    }
+  ],
+  "panels": [
+    {
+      "title": "Granada's start",
+      "items": [
+        {
+          "label": "Let the succession war win",
+          "text": "The Granadan War of Succession disaster starts at once. Side with the pretenders and let them take every province fast. Your awful ruler is replaced by Yusuf, which ends the disaster."
+        },
+        {
+          "label": "Castile truce until 1448",
+          "text": "You can't be attacked by Castile, and can't attack them, before 1448. Everything before then is prep for that war."
+        },
+        {
+          "label": "Morocco is the key ally",
+          "text": "Get them to 150 opinion for the first mission, and build favors with them so they join your wars on Castile."
+        },
+        {
+          "label": "Iqta interaction",
+          "text": "Set the government interaction to the -5% core creation cost option. You will core a lot of Iberia at once."
+        }
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "name": "Day one setup",
+      "era": "11 Nov 1444",
+      "jump": "1444",
+      "intro": "All of this happens before you unpause. Restart until Castile and Aragon are rivals of each other, or the run gets much harder.",
+      "loadout": {
+        "tech": 0,
+        "note": "",
+        "have": []
+      },
+      "groups": [
+        {
+          "name": "Check the start",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "",
+              "text": "Castile and Aragon must be rivals. Restart until they are",
+              "chain": [],
+              "note": "If they ally each other, the Castile war is far harder",
+              "date": "Nov 1444",
+              "t": 60,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Make sure Morocco will ally you",
+              "chain": [],
+              "note": "Morocco is the most important ally of the run",
+              "date": "Nov 1444",
+              "t": 70,
+              "wait": false
+            }
+          ]
+        },
+        {
+          "name": "Estates",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "",
+              "text": "Give every estate its +1 monarch power privilege",
+              "chain": [],
+              "note": "Keep estate influence as low as you can so you can seize land later",
+              "date": "Nov 1444",
+              "t": 180,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Ulema: Religious Diplomats",
+              "chain": [],
+              "note": "Raises relations with Morocco so they accept the alliance",
+              "date": "Nov 1444",
+              "t": 70,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Merchants: the estate loans privilege",
+              "chain": [],
+              "note": "Even with bad loans, it is cheap money for the 1448 war",
+              "date": "Nov 1444",
+              "t": 160,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "",
+              "text": "Dhimmi: Self Government and Dhimmi Liberties",
+              "chain": [],
+              "note": "",
+              "date": "Nov 1444",
+              "t": 180,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "",
+              "text": "Seize land",
+              "chain": [],
+              "note": "",
+              "date": "Nov 1444",
+              "t": 280,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "Diet trick",
+              "text": "",
+              "chain": [
+                "Recruit troops until manpower is low",
+                "Summon the Diet",
+                "If the Amirs want 50% manpower, delete the troops you queued",
+                "Take the reward"
+              ],
+              "note": "He got a half-cost morale advisor. Ludi hoped for an agenda that gives claims on Tlemcen",
+              "date": "Nov 1444",
+              "t": 190,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            }
+          ]
+        },
+        {
+          "name": "Government and army",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "",
+              "text": "Iqta interaction: -5% core creation cost",
+              "chain": [],
+              "note": "",
+              "date": "Nov 1444",
+              "t": 120,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "National focus: military",
+              "chain": [],
+              "note": "",
+              "date": "Nov 1444",
+              "t": 280,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "",
+              "text": "Hire the Free Company mercenaries",
+              "chain": [],
+              "note": "Cool Bonobo hires the best company with a 3-shock general",
+              "date": "Nov 1444",
+              "t": 90,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "",
+              "text": "Lower fort maintenance",
+              "chain": [],
+              "note": "Weak forts let the pretenders win the succession war fast",
+              "date": "Nov 1444",
+              "t": 100,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "",
+              "text": "Mark the Andalusian provinces you want as vital interests",
+              "chain": [],
+              "note": "",
+              "date": "Nov 1444",
+              "t": 215,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "No other advisors for now",
+              "chain": [],
+              "note": "You can't afford them yet",
+              "date": "Nov 1444",
+              "t": 215,
+              "wait": false
+            }
+          ]
+        },
+        {
+          "name": "Diplomacy",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "Tunis",
+              "text": "Ally",
+              "chain": [],
+              "note": "Do this before Morocco. Morocco rivals Tunis, not the other way round",
+              "date": "Nov 1444",
+              "t": 290,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "Morocco",
+              "text": "",
+              "chain": [
+                "Ally",
+                "Royal marriage",
+                "Improve relations to 150"
+              ],
+              "note": "150 opinion completes the first mission",
+              "date": "Nov 1444",
+              "t": 280,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "Rivals",
+              "text": "",
+              "chain": [
+                "Tlemcen",
+                "Portugal"
+              ],
+              "note": "Rival anyone else you can",
+              "date": "Nov 1444",
+              "t": 100,
+              "wait": false
+            },
+            {
+              "who": "Tlemcen",
+              "text": "Build a spy network for a claim",
+              "chain": [],
+              "note": "",
+              "date": "Nov 1444",
+              "t": 200,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Send your light ships to protect trade in Sevilla",
+              "chain": [],
+              "note": "",
+              "date": "Nov 1444",
+              "t": 340,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Missions and Tlemcen",
+      "era": "Dec 1444 to Apr 1447",
+      "jump": "1445",
+      "intro": "Build favors with Morocco and Tunis and set up the general you'll need against Castile.",
+      "loadout": {
+        "tech": 3,
+        "note": "Muslim troops beat Iberian ones early, so fight Castile soon",
+        "have": [
+          "Alliances (Morocco, Tunis)",
+          "Rivals (Tlemcen, Portugal)",
+          "Free Company hired"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Missions",
+          "ordered": true,
+          "steps": [
+            {
+              "who": "Moroccan Ties",
+              "text": "Reach 150 opinion with Morocco",
+              "chain": [],
+              "note": "Morale of armies",
+              "date": "Jan 1445",
+              "t": 370,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "Castile",
+              "text": "Scornfully insult them",
+              "chain": [],
+              "note": "Completes the next mission. A plain insult gives a general with about 60 tradition, a scornful one gives 100. Save first if you want to reroll the pips",
+              "date": "Aug 1445",
+              "t": 285,
+              "wait": false
+            },
+            {
+              "who": "Mission",
+              "text": "Take the 100-tradition general and permanent claims on southern Castile",
+              "chain": [],
+              "note": "",
+              "date": "Aug 1445",
+              "t": 310,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Ask Morocco for military access",
+              "chain": [],
+              "note": "",
+              "date": "Jan 1445",
+              "t": 365,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "",
+              "text": "Recruit two galleys",
+              "chain": [],
+              "note": "",
+              "date": "Aug 1445",
+              "t": 335,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Keep army maintenance low until you have the Tlemcen claim",
+              "chain": [],
+              "note": "",
+              "date": "Mar 1445",
+              "t": 460,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            }
+          ]
+        },
+        {
+          "name": "War on Tlemcen",
+          "ordered": true,
+          "steps": [
+            {
+              "who": "Get ready",
+              "text": "",
+              "chain": [
+                "Get the claim from the spy network",
+                "Raise army maintenance a tick",
+                "Promise land to Morocco and Tunis"
+              ],
+              "note": "Promised land, delivered, is how you get favors for 1448",
+              "date": "Nov 1445",
+              "t": 545,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "Tlemcen",
+              "text": "Declare and call in Morocco and Tunis",
+              "chain": [],
+              "note": "",
+              "date": "Dec 1445",
+              "t": 370,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Race your allies to siege the provinces you want",
+              "chain": [],
+              "note": "Keep your mercs on your capital so allies don't occupy it",
+              "date": "Dec 1445",
+              "t": 570,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "Peace",
+              "text": "",
+              "chain": [
+                "Take one province for yourself",
+                "Give the rest to Morocco and Tunis"
+              ],
+              "note": "Gifts by war contribution. Morocco, with the most, keeps level favors on four provinces. Tunis, with 8%, gains a lot on two",
+              "date": "Apr 1447",
+              "t": 465,
+              "wait": false
+            }
+          ]
+        },
+        {
+          "name": "Other picks",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "",
+              "text": "Islamic school pick: mysticism, not legalism",
+              "chain": [],
+              "note": "Morale matters more against Castile",
+              "date": "Mar 1446",
+              "t": 620,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Succession war",
+      "era": "May 1447 to Mar 1448",
+      "jump": "1447",
+      "intro": "Let the pretenders win quickly. Yusuf takes the throne and the disaster ends.",
+      "loadout": {
+        "tech": 3,
+        "note": "",
+        "have": [
+          "100-tradition general",
+          "Favors with Morocco and Tunis"
+        ]
+      },
+      "groups": [
+        {
+          "name": "In order",
+          "ordered": true,
+          "steps": [
+            {
+              "who": "",
+              "text": "Mothball every fort the rebels attack",
+              "chain": [],
+              "note": "",
+              "date": "Aug 1447",
+              "t": 540,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Sortie from the capital's siege so its garrison drops and it falls",
+              "chain": [],
+              "note": "",
+              "date": "Aug 1447",
+              "t": 550,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Mothball Malaga's fort too",
+              "chain": [],
+              "note": "",
+              "date": "Aug 1447",
+              "t": 560,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Delete the extra fort once devastation hits zero",
+              "chain": [],
+              "note": "Keep it until then. It lowers devastation much faster",
+              "date": "Feb 1448",
+              "t": 575,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Yusuf enforces demands and becomes ruler",
+              "chain": [],
+              "note": "",
+              "date": "Feb 1448",
+              "t": 590,
+              "wait": true
+            },
+            {
+              "who": "",
+              "text": "Accept Yusuf as heir too if asked",
+              "chain": [],
+              "note": "",
+              "date": "Feb 1448",
+              "t": 600,
+              "wait": false
+            },
+            {
+              "who": "Missions",
+              "text": "",
+              "chain": [
+                "Rout the Pretenders (manpower recovery)",
+                "Restore Faith in the Throne (needs heir claim over 100)"
+              ],
+              "note": "",
+              "date": "Mar 1448",
+              "t": 630,
+              "wait": false
+            }
+          ]
+        },
+        {
+          "name": "Diplomacy",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "Tunis",
+              "text": "Curry favors",
+              "chain": [],
+              "note": "You want them in the 1449 war",
+              "date": "Aug 1447",
+              "t": 845,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "War with Castile",
+      "era": "May 1448 to Dec 1451",
+      "jump": "1448",
+      "intro": "Declare the day the truce ends, while Castile is still at war with Aragon. This is Ludi's route.",
+      "loadout": {
+        "tech": 3,
+        "note": "Mercenaries do most of the fighting",
+        "have": [
+          "Missions done (Moroccan Ties, the 100-tradition general)",
+          "Yusuf on the throne",
+          "Allies (Morocco, Tunis)"
+        ]
+      },
+      "groups": [
+        {
+          "name": "In order",
+          "ordered": true,
+          "steps": [
+            {
+              "who": "Get ready",
+              "text": "",
+              "chain": [
+                "Ulema: Expansion of Zealotry (+5% morale vs Catholics)",
+                "Delete your North African fort",
+                "Hire mercs with good generals (Free Company, Almogavars)",
+                "Take loans, including estate loans",
+                "Hire a morale advisor",
+                "Save the game"
+              ],
+              "note": "He skipped the discipline advisor because it costs too much upkeep",
+              "date": "May 1448",
+              "t": 665,
+              "wait": false
+            },
+            {
+              "who": "Castile",
+              "text": "Declare with Sevilla as the wargoal",
+              "chain": [],
+              "note": "Call Morocco. Tunis won't come while they like Castile",
+              "date": "May 1448",
+              "t": 755,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Hold Sevilla for the rest of the war",
+              "chain": [],
+              "note": "25 ticking war score",
+              "date": "May 1448",
+              "t": 780,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Siege every adjacent province fast",
+              "chain": [],
+              "note": "A blitz. You are losing money every month",
+              "date": "Jul 1448",
+              "t": 840,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Get an admiral and take the Strait of Gibraltar with Aragon and Morocco",
+              "chain": [],
+              "note": "",
+              "date": "Jul 1448",
+              "t": 845,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Lift Castile's sieges of Xativa and Alicante",
+              "chain": [],
+              "note": "You want them from Aragon later",
+              "date": "Sep 1448",
+              "t": 930,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Defensive edict in the capital",
+              "chain": [],
+              "note": "",
+              "date": "Feb 1449",
+              "t": 965,
+              "wait": false
+            },
+            {
+              "who": "Aragon",
+              "text": "Declare with Alicante as the wargoal",
+              "chain": [],
+              "note": "Before they find allies",
+              "date": "Feb 1449",
+              "t": 995,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Hit Castile's stacks one at a time before reinforcements arrive",
+              "chain": [],
+              "note": "",
+              "date": "May 1449",
+              "t": 1020,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Portugal may enforce peace and join",
+              "chain": [],
+              "note": "",
+              "date": "May 1449",
+              "t": 1065,
+              "wait": true
+            },
+            {
+              "who": "",
+              "text": "If Morocco peaces out, hire more mercs (Free Company, Almogavars, Basques) and fight on",
+              "chain": [],
+              "note": "",
+              "date": "Feb 1450",
+              "t": 1175,
+              "wait": false
+            },
+            {
+              "who": "Peace",
+              "text": "Aragon: white peace or prestige",
+              "chain": [],
+              "note": "Focus on Castile. The prestige gives morale",
+              "date": "Nov 1450",
+              "t": 1240,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Grant Patronage of the Arts before prestige events",
+              "chain": [],
+              "note": "",
+              "date": "Feb 1451",
+              "t": 1265,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Win the battle at Toledo",
+              "chain": [],
+              "note": "",
+              "date": "Apr 1451",
+              "t": 1295,
+              "wait": false
+            },
+            {
+              "who": "Peace",
+              "text": "Portugal: white peace once they accept",
+              "chain": [],
+              "note": "",
+              "date": "Dec 1451",
+              "t": 1335,
+              "wait": false
+            },
+            {
+              "who": "Peace",
+              "text": "",
+              "chain": [
+                "Wait until 31 December for the aggressive expansion tick",
+                "Take the Andalusian provinces",
+                "Take the La Mancha gold mine"
+              ],
+              "note": "Andalusia needs the highlighted provinces plus Algarve or Beja, or Alicante or Xativa",
+              "date": "31 Dec 1451",
+              "t": 1360,
+              "wait": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Other war plan: Castile and Portugal",
+      "era": "Feb 1449 to Aug 1453",
+      "jump": "1449",
+      "intro": "Will to Rule's version, if you'd rather fight Portugal and Castile together. Slower and harder, with the same end.",
+      "loadout": {
+        "tech": 3,
+        "note": "",
+        "have": [
+          "Same as the 1448 war"
+        ]
+      },
+      "groups": [
+        {
+          "name": "In order",
+          "ordered": true,
+          "steps": [
+            {
+              "who": "",
+              "text": "Portugal's truce ends in February 1449",
+              "chain": [],
+              "note": "Declare while England is still in the Hundred Years' War, or they'll help Portugal",
+              "date": "Feb 1449",
+              "t": 870,
+              "wait": true,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "Castile",
+              "text": "Declare on Castile and Portugal together",
+              "chain": [],
+              "note": "",
+              "date": "Mar 1450",
+              "t": 900,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "",
+              "text": "Race to Evora and Lisbon to get Portugal out",
+              "chain": [],
+              "note": "",
+              "date": "Mar 1450",
+              "t": 905,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "",
+              "text": "Spread out and siege as much as you can to slow them",
+              "chain": [],
+              "note": "",
+              "date": "Mar 1450",
+              "t": 930,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "Peace",
+              "text": "",
+              "chain": [
+                "Portugal: the provinces you need for Andalusia",
+                "Money"
+              ],
+              "note": "",
+              "date": "Sep 1451",
+              "t": 1065,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "",
+              "text": "Siege the provinces you want before Morocco does",
+              "chain": [],
+              "note": "Morocco won't hand them over",
+              "date": "Nov 1451",
+              "t": 1115,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "",
+              "text": "Let Morocco siege your occupied provinces back",
+              "chain": [],
+              "note": "Less war exhaustion",
+              "date": "Jan 1452",
+              "t": 1150,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "Peace",
+              "text": "",
+              "chain": [
+                "Castile: all of southern Spain",
+                "All their money"
+              ],
+              "note": "Morocco will want the land and break the alliance later. Fine, they're your next target",
+              "date": "Aug 1453",
+              "t": 1350,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Recover and core",
+      "era": "Dec 1451 to Jun 1453",
+      "jump": "1452",
+      "intro": "Fix the money, avoid a coalition, and core everything you took.",
+      "loadout": {
+        "tech": 3,
+        "note": "",
+        "have": [
+          "Southern Iberia taken",
+          "La Mancha gold mine"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Money",
+          "ordered": true,
+          "steps": [
+            {
+              "who": "",
+              "text": "Liberate Cordoba mission",
+              "chain": [],
+              "note": "Permanent province modifiers. Needs Ulema influence and stability",
+              "date": "Dec 1451",
+              "t": 1415,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Pay off loans",
+              "chain": [],
+              "note": "",
+              "date": "Dec 1451",
+              "t": 1440,
+              "wait": false
+            },
+            {
+              "who": "Loans",
+              "text": "",
+              "chain": [
+                "Take new estate loans",
+                "Pay off the expensive bank loans with them"
+              ],
+              "note": "Lower interest, same total",
+              "date": "Aug 1453",
+              "t": 1420,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "",
+              "text": "Sell titles and pay off more loans",
+              "chain": [],
+              "note": "",
+              "date": "Jan 1452",
+              "t": 1510,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Disband the mercs with no manpower left",
+              "chain": [],
+              "note": "",
+              "date": "Jan 1452",
+              "t": 1535,
+              "wait": false
+            }
+          ]
+        },
+        {
+          "name": "Diplomacy",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "Ottomans",
+              "text": "",
+              "chain": [
+                "Improve relations",
+                "Ally"
+              ],
+              "note": "With Morocco and Tunis too, no coalition will attack you",
+              "date": "Jan 1452",
+              "t": 1500,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Improve relations with every coalition member until they leave",
+              "chain": [],
+              "note": "",
+              "date": "Jan 1452",
+              "t": 1480,
+              "wait": false
+            },
+            {
+              "who": "Rivals",
+              "text": "",
+              "chain": [
+                "Castile",
+                "Aragon"
+              ],
+              "note": "",
+              "date": "Aug 1453",
+              "t": 1720,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Keep currying favors with the Ottomans",
+              "chain": [],
+              "note": "",
+              "date": "Nov 1453",
+              "t": 1505,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            }
+          ]
+        },
+        {
+          "name": "Provinces",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "",
+              "text": "Core everything, La Mancha first",
+              "chain": [],
+              "note": "",
+              "date": "Jan 1452",
+              "t": 1445,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Lower autonomy everywhere",
+              "chain": [],
+              "note": "Without it you get little out of the provinces",
+              "date": "Jul 1453",
+              "t": 1655,
+              "wait": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Andalusia",
+      "era": "Jul 1453 onward",
+      "jump": "1453",
+      "intro": "Ludi forms it in July 1453, Will to Rule in June 1455.",
+      "loadout": {
+        "tech": 4,
+        "note": "",
+        "have": [
+          "Every Andalusia province cored",
+          "Ottoman alliance"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Form it",
+          "ordered": true,
+          "steps": [
+            {
+              "who": "",
+              "text": "Make every province a full state",
+              "chain": [],
+              "note": "",
+              "date": "Jul 1453",
+              "t": 1600,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Restore Andalusia",
+              "chain": [],
+              "note": "Andalusian Sultanate: -10% idea cost and more tolerance. Ideas open with +15% morale and -15% fire damage taken. Claims on much of Iberia",
+              "date": "Jul 1453",
+              "t": 1610,
+              "wait": false
+            }
+          ]
+        },
+        {
+          "name": "Afterwards",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "",
+              "text": "Grant the Ulema missionary privilege and convert",
+              "chain": [],
+              "note": "Convert La Mancha first, it's the fastest. Converting unlocks more mission claims",
+              "date": "Jul 1453",
+              "t": 1700,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Protect trade in Sevilla with every light ship",
+              "chain": [],
+              "note": "",
+              "date": "Feb 1454",
+              "t": 1745,
+              "wait": false
+            },
+            {
+              "who": "Algiers",
+              "text": "",
+              "chain": [
+                "Release them",
+                "Curry favors with Tunis",
+                "Trade favors for Tunis's provinces in North Africa"
+              ],
+              "note": "",
+              "date": "Sep 1454",
+              "t": 1780,
+              "wait": false
+            },
+            {
+              "who": "Tlemcen",
+              "text": "Annex them when the truce ends",
+              "chain": [],
+              "note": "",
+              "date": "Jul 1455",
+              "t": 1800,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "Get a province back from Morocco before the alliance breaks",
+              "chain": [],
+              "note": "",
+              "date": "May 1454",
+              "t": 1540,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "",
+              "text": "Attack Morocco once the truces are up",
+              "chain": [],
+              "note": "",
+              "date": "Jul 1455",
+              "t": 1650,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            },
+            {
+              "who": "",
+              "text": "Release Leon, Galicia, Valencia and Catalonia from Spain to break it up",
+              "chain": [],
+              "note": "",
+              "date": "Jul 1455",
+              "t": 1665,
+              "wait": false,
+              "video": "mBtJaolnUME"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Other route: join the HRE",
+      "era": "Dec 1444 to 1565",
+      "jump": "HRE",
+      "intro": "Cool Bonobo's run. Skip the Castile war, get a capital inside the Empire, and grow under Austria's protection with a shot at Burgundy and the crown.",
+      "loadout": {
+        "tech": 0,
+        "note": "",
+        "have": []
+      },
+      "groups": [
+        {
+          "name": "Get into the Empire",
+          "ordered": true,
+          "steps": [
+            {
+              "who": "Day one",
+              "text": "",
+              "chain": [
+                "Mana privileges, estate loans, Religious Diplomats",
+                "Hire the best merc company",
+                "Ally Morocco and Tunis",
+                "Rival Tlemcen",
+                "Military focus"
+              ],
+              "note": "",
+              "date": "Nov 1444",
+              "t": 30,
+              "wait": false,
+              "video": "XKQ7di1YBdw"
+            },
+            {
+              "who": "East Frisia",
+              "text": "Declare with no CB",
+              "chain": [],
+              "note": "A one-province minor on the HRE border, easy to take",
+              "date": "Dec 1444",
+              "t": 80,
+              "wait": false,
+              "video": "XKQ7di1YBdw"
+            },
+            {
+              "who": "",
+              "text": "Ship your mercs over and land in Bremen",
+              "chain": [],
+              "note": "Ask for military access first. Bremen locks out their allies",
+              "date": "Feb 1445",
+              "t": 95,
+              "wait": false,
+              "video": "XKQ7di1YBdw"
+            },
+            {
+              "who": "Peace",
+              "text": "",
+              "chain": [
+                "Vassalize East Frisia",
+                "Take Oldenburg in the next war"
+              ],
+              "note": "",
+              "date": "May 1446",
+              "t": 150,
+              "wait": false,
+              "video": "XKQ7di1YBdw"
+            },
+            {
+              "who": "",
+              "text": "Install Yusuf through the succession war, mothballing forts",
+              "chain": [],
+              "note": "",
+              "date": "Jan 1447",
+              "t": 215,
+              "wait": false,
+              "video": "XKQ7di1YBdw"
+            },
+            {
+              "who": "Austria",
+              "text": "",
+              "chain": [
+                "Improve relations",
+                "Ally"
+              ],
+              "note": "",
+              "date": "Mar 1448",
+              "t": 315,
+              "wait": false,
+              "video": "XKQ7di1YBdw"
+            },
+            {
+              "who": "",
+              "text": "Scornfully insult Castile for the 100-tradition general",
+              "chain": [],
+              "note": "",
+              "date": "Apr 1455",
+              "t": 455,
+              "wait": false,
+              "video": "XKQ7di1YBdw"
+            },
+            {
+              "who": "",
+              "text": "If Castile wars you, give up Granada and accept becoming Catholic",
+              "chain": [],
+              "note": "Your capital moves to Oldenburg, a Catholic HRE province, and you join the Empire",
+              "date": "Nov 1458",
+              "t": 545,
+              "wait": false,
+              "video": "XKQ7di1YBdw"
+            }
+          ]
+        },
+        {
+          "name": "Grow inside it",
+          "ordered": true,
+          "steps": [
+            {
+              "who": "",
+              "text": "First idea group: Diplomatic",
+              "chain": [],
+              "note": "",
+              "date": "Oct 1462",
+              "t": 765,
+              "wait": false,
+              "video": "XKQ7di1YBdw"
+            },
+            {
+              "who": "",
+              "text": "Take estate loans to pay off bank loans",
+              "chain": [],
+              "note": "",
+              "date": "Dec 1461",
+              "t": 725,
+              "wait": false,
+              "video": "XKQ7di1YBdw"
+            },
+            {
+              "who": "",
+              "text": "Keep more provinces than any other heir candidate for the Burgundian inheritance",
+              "chain": [],
+              "note": "",
+              "date": "Dec 1461",
+              "t": 730,
+              "wait": false,
+              "video": "XKQ7di1YBdw"
+            },
+            {
+              "who": "",
+              "text": "Reform: Representatives of the Crown and become Emperor",
+              "chain": [],
+              "note": "",
+              "date": "Oct 1477",
+              "t": 935,
+              "wait": false,
+              "video": "XKQ7di1YBdw"
+            },
+            {
+              "who": "",
+              "text": "Inherit Burgundy",
+              "chain": [],
+              "note": "",
+              "date": "Sep 1489",
+              "t": 1110,
+              "wait": true,
+              "video": "XKQ7di1YBdw"
+            },
+            {
+              "who": "",
+              "text": "Use the Emperor's power to beat Castile, Portugal and Aragon one by one",
+              "chain": [],
+              "note": "Break their alliances in each peace before the next war",
+              "date": "Jan 1495",
+              "t": 1145,
+              "wait": false,
+              "video": "XKQ7di1YBdw"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

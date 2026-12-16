@@ -76,6 +76,9 @@ def validate(g: dict) -> None:
             raise ValueError(f"guide is missing '{key}'")
     g.setdefault("patch", "unknown")
     g.setdefault("panels", [])
+    # Optional extra source videos. A step picks one with "video": "<id>"; without it, the step is from "video".
+    g.setdefault("videos", [])
+    ids = {v["id"] for v in [g["video"], *g["videos"]]}
     for pi, p in enumerate(g["phases"]):
         where = f"phase {pi} ('{p.get('name', '?')}')"
         for key in ("name", "era", "jump", "groups"):
@@ -95,6 +98,8 @@ def validate(g: dict) -> None:
                     raise ValueError(f"{where} group {gi} step {si} needs 'date' and 't'")
                 if not isinstance(s["t"], int):
                     raise ValueError(f"{where} group {gi} step {si}: 't' must be whole seconds")
+                if s.get("video", g["video"]["id"]) not in ids:
+                    raise ValueError(f"{where} group {gi} step {si}: video '{s['video']}' is not in 'video' or 'videos'")
                 if not (s["text"] or s["chain"]):
                     raise ValueError(f"{where} group {gi} step {si} has neither 'text' nor 'chain'")
 

@@ -1,0 +1,1174 @@
+{
+  "nation": "The Knights",
+  "patch": "1.34",
+  "summary": "EU4 1.34, 1444 to 1511, eliminating the Ottomans as The Knights.",
+  "video": {
+    "id": "YhO1iR0BYJ8",
+    "title": "EU4 A to Z - The Knights Are The HARDEST START IN THE GAME",
+    "channel": "The Red Hawk"
+  },
+  "panels": [
+    {
+      "title": "The Knights at sea",
+      "items": [
+        {
+          "label": "Raid coasts",
+          "text": "The Knights can raid from day one. Use raids to pay for ships and replenish sailors. Spare the coasts of countries you want to ally."
+        },
+        {
+          "label": "Island traps",
+          "text": "Watch for an enemy army to cross onto an island. Hold the mainland end of the strait and block the return crossing with your fleet. Use the time to siege the mainland."
+        }
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "name": "Day one on Rhodes",
+      "era": "11 Nov 1444",
+      "jump": "1444",
+      "intro": "Ally Venice and use Aragon to get Malta. The Red Hawk lost four starts with those two and the Pope alone. Poland and Lithuania made the difference against the Ottomans.",
+      "loadout": {
+        "tech": 0,
+        "note": "",
+        "have": []
+      },
+      "groups": [
+        {
+          "name": "Estates and advisors",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "Estates",
+              "text": "Match the opening estate screen before unpausing",
+              "chain": [],
+              "note": "Pause at 3:37 to match the icons. The video skips the individual picks and shows 3 clergy, 3 nobility and 5 bourgeoisie privileges, with 5% crownland.",
+              "date": "Nov 1444",
+              "t": 216,
+              "wait": false
+            },
+            {
+              "who": "Diplomatic advisor",
+              "text": "Look for diplomatic reputation",
+              "chain": [],
+              "note": "Hire an improve relations advisor if you can't get one.",
+              "date": "Nov 1444",
+              "t": 218,
+              "wait": false
+            }
+          ]
+        },
+        {
+          "name": "Trade and diplomacy",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "Merchants",
+              "text": "Collect in Constantinople and Ragusa",
+              "chain": [],
+              "note": "Use Establish Communities in Ragusa if you need better relations there.",
+              "date": "Nov 1444",
+              "t": 223,
+              "wait": false
+            },
+            {
+              "who": "Diplomats",
+              "text": "Improve relations with Venice and Aragon at the same time",
+              "chain": [],
+              "note": "",
+              "date": "Nov 1444",
+              "t": 232,
+              "wait": false
+            }
+          ]
+        },
+        {
+          "name": "Army and fleet",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "Opening raid",
+              "text": "",
+              "chain": [
+                "Lower army maintenance",
+                "Send the fleet to raid coasts for ducats and sailors"
+              ],
+              "note": "Skip sea zones that contain provinces belonging to allies you want.",
+              "date": "Nov 1444",
+              "t": 241,
+              "wait": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Malta and the Greek claims",
+      "era": "Apr 1445 to Mar 1448",
+      "jump": "1445",
+      "intro": "Use the papal mission for claims. Save the spy network on Byzantium for faster sieges.",
+      "loadout": {
+        "tech": 3,
+        "note": "",
+        "have": [
+          "Venice's guarantee",
+          "Diplomats improving with Venice and Aragon"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Alliances and missions",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "Venice",
+              "text": "",
+              "chain": [
+                "Sign the alliance",
+                "Improve relations with the Papal State"
+              ],
+              "note": "",
+              "date": "Apr 1445",
+              "t": 258,
+              "wait": false
+            },
+            {
+              "who": "Sway the Pope",
+              "text": "",
+              "chain": [
+                "Buy an indulgence",
+                "Complete Sway the Pope for permanent claims in Greece"
+              ],
+              "note": "",
+              "date": "May 1447",
+              "t": 264,
+              "wait": false
+            },
+            {
+              "who": "Maritime Allies",
+              "text": "",
+              "chain": [
+                "Ally Aragon and the Papal State",
+                "Complete Maritime Allies",
+                "Accept Malta from Aragon"
+              ],
+              "note": "",
+              "date": "Oct 1447",
+              "t": 270,
+              "wait": false
+            }
+          ]
+        },
+        {
+          "name": "Prepare for Byzantium",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "Byzantium",
+              "text": "Build a spy network to speed up sieges",
+              "chain": [],
+              "note": "",
+              "date": "Nov 1447",
+              "t": 280,
+              "wait": false
+            },
+            {
+              "who": "Crusader Fleet",
+              "text": "Complete the mission for +25% galley combat ability for 20 years",
+              "chain": [],
+              "note": "It also gives permanent claims on the Aleppo and Palestine areas.",
+              "date": "Mar 1448",
+              "t": 285,
+              "wait": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Take Morea and release Byzantium",
+      "era": "Nov 1450 to Feb 1454",
+      "jump": "1450",
+      "intro": "Race the other attackers to southern Greece. Once the Ottomans take Constantinople, you can annex what remains and release Byzantium with its cores.",
+      "loadout": {
+        "tech": 3,
+        "note": "",
+        "have": [
+          "Allies (Venice, Aragon and the Papal State)",
+          "Malta (Maritime Allies)",
+          "Greek claims (Sway the Pope)",
+          "Galley bonus (Crusader Fleet)"
+        ]
+      },
+      "groups": [
+        {
+          "name": "In order",
+          "ordered": true,
+          "steps": [
+            {
+              "who": "",
+              "text": "an opening to occupy southern Greece first",
+              "chain": [],
+              "note": "He expected the Ottomans to attack. Venice moved first, but its troops were still in the north.",
+              "date": "Nov 1450",
+              "t": 303,
+              "wait": true
+            },
+            {
+              "who": "Declare",
+              "text": "Use Conquest for Morea",
+              "chain": [],
+              "note": "Serbia joins Byzantium and Athens. The Byzantine army is on Naxos.",
+              "date": "2 Dec 1450",
+              "t": 324,
+              "wait": false
+            },
+            {
+              "who": "Morea",
+              "text": "",
+              "chain": [
+                "Cancel the ships under construction",
+                "Hire the Free Company",
+                "Make your ruler a general",
+                "Siege the fort in Morea"
+              ],
+              "note": "His ruler rolled 5 siege. A slower siege can change the race.",
+              "date": "Dec 1450",
+              "t": 329,
+              "wait": false
+            },
+            {
+              "who": "Athens",
+              "text": "Occupy Athens as well",
+              "chain": [],
+              "note": "Only try for Constantinople if you can get past the Byzantine fleet and beat the Ottomans there.",
+              "date": "Oct 1451",
+              "t": 382,
+              "wait": false
+            },
+            {
+              "who": "Decision",
+              "text": "Take Rhodians and other Greeks in the Order",
+              "chain": [],
+              "note": "Spend 100 diplomatic power and 1 stability to accept Greek. Cultural Manpower gives +5% manpower, +15% garrison growth and +25% garrison size for the rest of the game.",
+              "date": "Feb 1453",
+              "t": 389,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "the Ottomans to take Constantinople in their peace deal",
+              "chain": [],
+              "note": "They now hold the Byzantine cores you want to reconquer.",
+              "date": "Jan 1454",
+              "t": 427,
+              "wait": true
+            },
+            {
+              "who": "Serbia",
+              "text": "White peace Serbia once Venice has made peace with them",
+              "chain": [],
+              "note": "",
+              "date": "Feb 1454",
+              "t": 431,
+              "wait": false
+            },
+            {
+              "who": "Peace",
+              "text": "",
+              "chain": [
+                "Annex Morea, Achaea and Corinth",
+                "Take Athens in the same deal"
+              ],
+              "note": "The peace screen shows 22.1 aggressive expansion.",
+              "date": "23 Feb 1454",
+              "t": 435,
+              "wait": false
+            },
+            {
+              "who": "Byzantium",
+              "text": "",
+              "chain": [
+                "Release Byzantium as a vassal",
+                "Grant it Athens separately"
+              ],
+              "note": "Athens stays with you when you release Byzantium.",
+              "date": "Feb 1454",
+              "t": 441,
+              "wait": false
+            },
+            {
+              "who": "Foothold in Greece",
+              "text": "Take the mission for claims in northern Greece, Macedonia, Thrace and Hüdavendigar",
+              "chain": [],
+              "note": "",
+              "date": "Feb 1454",
+              "t": 454,
+              "wait": false
+            },
+            {
+              "who": "Subject focus",
+              "text": "Set Byzantium to Siege",
+              "chain": [],
+              "note": "",
+              "date": "Feb 1454",
+              "t": 458,
+              "wait": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bring in Poland and Lithuania",
+      "era": "Mar 1454 to Oct 1460",
+      "jump": "1454",
+      "intro": "Check whether Poland rules Lithuania. In this run they stayed independent, so each could join the first Ottoman war separately.",
+      "loadout": {
+        "tech": 4,
+        "note": "",
+        "have": [
+          "Vassal (Byzantium, including Athens)",
+          "Claims (Foothold in Greece)",
+          "Venice allied"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Allies",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "Poland",
+              "text": "",
+              "chain": [
+                "Check whether Poland rivals the Ottomans",
+                "Scornfully insult the Ottomans",
+                "Set your attitude toward them to Threatened",
+                "Ally Poland"
+              ],
+              "note": "The alliance comes through in June.",
+              "date": "Mar 1454",
+              "t": 469,
+              "wait": false
+            },
+            {
+              "who": "Albania",
+              "text": "Ally Albania for Skanderbeg if he's still alive",
+              "chain": [],
+              "note": "He died before the war, but Albania still joined.",
+              "date": "Jun 1454",
+              "t": 499,
+              "wait": false
+            },
+            {
+              "who": "Lithuania",
+              "text": "Ally Lithuania separately if Poland has no union over it",
+              "chain": [],
+              "note": "Castile got Aragon in a union. Lithuania replaced Aragon and could march straight into the Balkans.",
+              "date": "Jun 1455",
+              "t": 520,
+              "wait": false
+            },
+            {
+              "who": "Favors",
+              "text": "Curry favors with Venice, Poland, Lithuania and Albania",
+              "chain": [],
+              "note": "Aim for 10 each so you can call them without promising land. The Pope sits this one out.",
+              "date": "Sep 1456",
+              "t": 528,
+              "wait": false
+            }
+          ]
+        },
+        {
+          "name": "Reform and Renaissance",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "Tier 2",
+              "text": "Take Mission on the High Seas",
+              "chain": [],
+              "note": "Gain +20% sailors, +25% naval force limit, +33% chance to capture enemy ships and +10% marines force limit.",
+              "date": "Apr 1454",
+              "t": 478,
+              "wait": false
+            },
+            {
+              "who": "Rhodes",
+              "text": "",
+              "chain": [
+                "Reach tech 4 in all three categories",
+                "Use Encourage Development in the Aegean Archipelago",
+                "Develop Rhodes toward 10 in each category for the Renaissance"
+              ],
+              "note": "",
+              "date": "Oct 1454",
+              "t": 505,
+              "wait": false
+            }
+          ]
+        },
+        {
+          "name": "Fleet and timing",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "Fleet",
+              "text": "Build past your naval force limit so you and Venice can control the crossings",
+              "chain": [],
+              "note": "He has 30 ships by the declaration.",
+              "date": "Sep 1456",
+              "t": 539,
+              "wait": false
+            },
+            {
+              "who": "Ottomans",
+              "text": "Look for a war that keeps their army in Anatolia",
+              "chain": [],
+              "note": "If they stay in Europe, watch the islands off Epirus instead.",
+              "date": "Nov 1458",
+              "t": 558,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "an Ottoman stack to cross to Cephalonia",
+              "chain": [],
+              "note": "Check your favors before committing. The first stack left to fight rebels, but 16,000 came back.",
+              "date": "Aug 1459",
+              "t": 581,
+              "wait": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Reconquer Arta and Constantinople",
+      "era": "Oct 1460 to Oct 1465",
+      "jump": "1460",
+      "intro": "The first trap at Cephalonia buys time for your allies to arrive. Keep the Ottomans on Corfu while your allies occupy the mainland.",
+      "loadout": {
+        "tech": 4,
+        "note": "Keep 4,000 men under a fast general separate from the force going to Arta.",
+        "have": [
+          "Allies with favors (Venice, Poland, Lithuania and Albania)",
+          "Vassal (Byzantium)",
+          "Tier 2 (Mission on the High Seas)",
+          "Crusader Fleet bonus still active"
+        ]
+      },
+      "groups": [
+        {
+          "name": "In order",
+          "ordered": true,
+          "steps": [
+            {
+              "who": "Declare",
+              "text": "",
+              "chain": [
+                "Pick Reconquest for the Byzantine core of Arta",
+                "Call Albania, Poland, Lithuania and Venice with favors"
+              ],
+              "note": "",
+              "date": "2 Oct 1460",
+              "t": 615,
+              "wait": false
+            },
+            {
+              "who": "Cephalonia",
+              "text": "",
+              "chain": [
+                "Send 4,000 men under your fastest general to engage the Ottoman stack on Cephalonia",
+                "Occupy Arta with the other army",
+                "Block the crossing with your fleet"
+              ],
+              "note": "Expect to lose the 4,000. Another Ottoman stack can still attack Arta from the mainland.",
+              "date": "Oct 1460",
+              "t": 626,
+              "wait": false
+            },
+            {
+              "who": "Venice",
+              "text": "Allow the Venetian fleet to attach",
+              "chain": [],
+              "note": "",
+              "date": "Oct 1460",
+              "t": 645,
+              "wait": false
+            },
+            {
+              "who": "If you lose at Arta",
+              "text": "Regroup with the allied armies and come back from the north",
+              "chain": [],
+              "note": "His surviving army retreated all the way to Poland.",
+              "date": "Jan 1461",
+              "t": 652,
+              "wait": false
+            },
+            {
+              "who": "Corfu",
+              "text": "Block the Ottoman army on Corfu and keep it there while your allies advance",
+              "chain": [],
+              "note": "",
+              "date": "Sep 1461",
+              "t": 668,
+              "wait": false
+            },
+            {
+              "who": "First idea group",
+              "text": "Take Quantity",
+              "chain": [],
+              "note": "Byzantium will receive most of the land, so you need more troops from your own few provinces.",
+              "date": "Dec 1461",
+              "t": 671,
+              "wait": false
+            },
+            {
+              "who": "Military advisor",
+              "text": "Hire the morale of armies advisor",
+              "chain": [],
+              "note": "",
+              "date": "Dec 1461",
+              "t": 693,
+              "wait": false
+            },
+            {
+              "who": "Mainland",
+              "text": "",
+              "chain": [
+                "Occupy the Balkans",
+                "Follow the allies into Anatolia",
+                "Let Poland finish the trapped army on Corfu"
+              ],
+              "note": "Poland wipes the last Ottoman stack in December 1464.",
+              "date": "Jun 1462",
+              "t": 697,
+              "wait": false
+            },
+            {
+              "who": "Occupations",
+              "text": "Transfer the Byzantine cores to Byzantium",
+              "chain": [],
+              "note": "Give it Cephalonia too, even though it lacks a core there. Keep Sugla and Ohrid for yourself.",
+              "date": "Dec 1464",
+              "t": 713,
+              "wait": false
+            },
+            {
+              "who": "Peace",
+              "text": "",
+              "chain": [
+                "Recover your core in Sugla",
+                "Return the Byzantine cores, including Arta and Constantinople",
+                "Give Cephalonia to Byzantium",
+                "Take Ohrid for yourself",
+                "Take 146 ducats with the remaining war score"
+              ],
+              "note": "The offer costs 100 war score and shows 38.8 aggressive expansion. The allies joined for favors, so you owe them no land.",
+              "date": "1 Oct 1465",
+              "t": 730,
+              "wait": false
+            },
+            {
+              "who": "Bulgaria",
+              "text": "Release Bulgaria from Ohrid to get a second vassal with cores in Ottoman land",
+              "chain": [],
+              "note": "",
+              "date": "Oct 1465",
+              "t": 748,
+              "wait": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Start integrating Byzantium",
+      "era": "Oct 1465 to Nov 1480",
+      "jump": "1465",
+      "intro": "Start annexation early. Byzantium has its cores back and takes until 1493 to integrate.",
+      "loadout": {
+        "tech": 5,
+        "note": "",
+        "have": [
+          "First idea group (Quantity)",
+          "Vassals (Byzantium and Bulgaria)",
+          "Sugla recovered on the Anatolian coast"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Subjects and reforms",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "Byzantium",
+              "text": "Improve relations to 190",
+              "chain": [],
+              "note": "",
+              "date": "Oct 1465",
+              "t": 754,
+              "wait": false
+            },
+            {
+              "who": "Byzantium",
+              "text": "Start diplomatic annexation at 190 relations",
+              "chain": [],
+              "note": "",
+              "date": "Dec 1467",
+              "t": 844,
+              "wait": false
+            },
+            {
+              "who": "Tier 3",
+              "text": "Take Education of the Court for 15% cheaper advisors",
+              "chain": [],
+              "note": "",
+              "date": "Jul 1469",
+              "t": 888,
+              "wait": false
+            },
+            {
+              "who": "Nobility",
+              "text": "Grant Nobility Integration Policy for the annexations",
+              "chain": [],
+              "note": "",
+              "date": "Aug 1470",
+              "t": 898,
+              "wait": false
+            },
+            {
+              "who": "Second idea group",
+              "text": "Take Religious at administrative tech 7",
+              "chain": [],
+              "note": "Feeding your subjects has left you with administrative power to spend.",
+              "date": "Feb 1476",
+              "t": 980,
+              "wait": false
+            }
+          ]
+        },
+        {
+          "name": "Army, fleet and religion",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "Cavalry",
+              "text": "Disband the starting cavalry if you still have it",
+              "chain": [],
+              "note": "He meant to do this at the start.",
+              "date": "Apr 1466",
+              "t": 809,
+              "wait": false
+            },
+            {
+              "who": "Smyrne",
+              "text": "Convert the Sunni province",
+              "chain": [],
+              "note": "Check missionary upkeep if the budget suddenly turns negative.",
+              "date": "Dec 1473",
+              "t": 929,
+              "wait": false
+            },
+            {
+              "who": "Fleet",
+              "text": "Build more ships before the Ottoman truce expires",
+              "chain": [],
+              "note": "",
+              "t": 931,
+              "date": "Dec 1473",
+              "wait": false
+            },
+            {
+              "who": "Generals",
+              "text": "Give new rulers military command",
+              "chain": [],
+              "note": "The next one rolls 6 shock.",
+              "date": "Nov 1475",
+              "t": 974,
+              "wait": false
+            }
+          ]
+        },
+        {
+          "name": "Alliances",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "Venice",
+              "text": "Keep Venice off your rival list",
+              "chain": [],
+              "note": "He clicked Venice by mistake and lost an ally. The later war for Kosovo follows that mistake.",
+              "date": "Nov 1465",
+              "t": 787,
+              "wait": false
+            },
+            {
+              "who": "Poland",
+              "text": "Accept the call against Hungary if Hungary is weak",
+              "chain": [],
+              "note": "A union would strengthen Poland for the next Ottoman war.",
+              "date": "Aug 1475",
+              "t": 937,
+              "wait": false
+            },
+            {
+              "who": "Coalition",
+              "text": "",
+              "chain": [
+                "Check who joins the coalition after Poland gets Hungary",
+                "Break the alliance if Lithuania and other major powers join it"
+              ],
+              "note": "He drops Poland in June. Re-ally later if the danger passes.",
+              "date": "Jan 1479",
+              "t": 991,
+              "wait": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Take Bulgaria back from the Ottomans",
+      "era": "Nov 1480 to May 1486",
+      "jump": "1480",
+      "intro": "Lithuania is the only ally willing to join. Use your fleet to keep the Ottoman army out of Bulgaria while you occupy the war goal.",
+      "loadout": {
+        "tech": 6,
+        "note": "",
+        "have": [
+          "Ally (Lithuania)",
+          "Bulgaria released in Ohrid",
+          "Byzantium integrating",
+          "Ideas (Quantity and Religious)"
+        ]
+      },
+      "groups": [
+        {
+          "name": "In order",
+          "ordered": true,
+          "steps": [
+            {
+              "who": "",
+              "text": "the Ottoman truce to expire",
+              "chain": [],
+              "note": "Check who will answer. Tunis now backs the Ottomans.",
+              "date": "Nov 1480",
+              "t": 1017,
+              "wait": true
+            },
+            {
+              "who": "Get ready",
+              "text": "",
+              "chain": [
+                "Compare fleet sizes",
+                "Move the army into position in the Balkans",
+                "Station the fleet at the straits"
+              ],
+              "note": "",
+              "date": "Nov 1480",
+              "t": 1041,
+              "wait": false
+            },
+            {
+              "who": "Declare",
+              "text": "Select Conquest for Üsküp using Byzantium's claim and call Lithuania",
+              "chain": [],
+              "note": "He says reconquest, but both the declaration and peace screens show Conquest of Üsküp.",
+              "date": "7 Feb 1481",
+              "t": 1052,
+              "wait": false
+            },
+            {
+              "who": "Anatolia",
+              "text": "",
+              "chain": [
+                "Occupy the Bulgarian provinces",
+                "Cross only when Lithuania goes in",
+                "Barrage the Ottoman capital"
+              ],
+              "note": "If Lithuania stays in Europe, stick to the blockade.",
+              "date": "Aug 1482",
+              "t": 1063,
+              "wait": false
+            },
+            {
+              "who": "Kocaeli",
+              "text": "Check the cannon requirement before trying a second barrage",
+              "chain": [],
+              "note": "He lacks enough artillery here.",
+              "date": "Jun 1483",
+              "t": 1092,
+              "wait": false
+            },
+            {
+              "who": "Peace",
+              "text": "",
+              "chain": [
+                "Demand war reparations",
+                "Give Bulgaria the Balkan provinces from Üsküp to the Black Sea",
+                "Keep Aydın for yourself"
+              ],
+              "note": "Include Kostendil, Filibe, Nigbolu and Sofya. The deal costs 100 war score and shows 58.3 aggressive expansion.",
+              "date": "2 May 1486",
+              "t": 1125,
+              "wait": false
+            },
+            {
+              "who": "Aydın",
+              "text": "Core the province",
+              "chain": [],
+              "note": "",
+              "date": "May 1486",
+              "t": 1149,
+              "wait": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Annex Byzantium and rebuild",
+      "era": "Mar 1491 to Jan 1495",
+      "jump": "1491",
+      "intro": "Once you own Greece directly, you can take larger loans and field an army of your own.",
+      "loadout": {
+        "tech": 6,
+        "note": "",
+        "have": [
+          "Bulgaria holds the reconquered land",
+          "Byzantine annexation nearly complete",
+          "Ottoman war reparations"
+        ]
+      },
+      "groups": [
+        {
+          "name": "Expansion",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "Ideas",
+              "text": "Finish Quantity",
+              "chain": [],
+              "note": "",
+              "date": "Mar 1491",
+              "t": 1164,
+              "wait": false
+            },
+            {
+              "who": "Eastern Anatolia",
+              "text": "Check whether the Mamluks cut off any Ottoman provinces",
+              "chain": [],
+              "note": "If necessary, take a Black Sea foothold in the next war and go through Trebizond once its Mamluk guarantee ends. He never needed this route.",
+              "date": "May 1491",
+              "t": 1167,
+              "wait": false
+            },
+            {
+              "who": "Byzantium",
+              "text": "",
+              "chain": [
+                "Complete annexation",
+                "State the former Byzantine land and finish its cores",
+                "Start annexing Bulgaria"
+              ],
+              "note": "",
+              "date": "Dec 1493",
+              "t": 1192,
+              "wait": false
+            },
+            {
+              "who": "Austria",
+              "text": "",
+              "chain": [
+                "Scornfully insult an Austrian rival",
+                "Ally Austria"
+              ],
+              "note": "",
+              "date": "Sep 1494",
+              "t": 1201,
+              "wait": false
+            }
+          ]
+        },
+        {
+          "name": "Government and money",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "Tier 4",
+              "text": "Take Lands for the Church",
+              "chain": [],
+              "note": "",
+              "date": "Oct 1494",
+              "t": 1206,
+              "wait": false
+            },
+            {
+              "who": "Bourgeoisie",
+              "text": "",
+              "chain": [
+                "Take the larger burgher loans",
+                "Expand the army",
+                "Fill all three advisor slots",
+                "Build workshops"
+              ],
+              "note": "The larger loans become available after you integrate Byzantium.",
+              "date": "Jan 1495",
+              "t": 1212,
+              "wait": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Optional war for Kosovo's gold",
+      "era": "Mar 1496 to Jun 1506",
+      "jump": "1496",
+      "intro": "Follow this detour if Venice holds Kosovo and you lost the alliance. The war lasts ten years and nearly empties the manpower pool.",
+      "loadout": {
+        "tech": 7,
+        "note": "",
+        "have": [
+          "Ally (Austria)",
+          "Byzantium annexed, Bulgaria integrating",
+          "Tier 4 (Lands for the Church)",
+          "Burgher loans and three advisors"
+        ]
+      },
+      "groups": [
+        {
+          "name": "In order",
+          "ordered": true,
+          "steps": [
+            {
+              "who": "Declare",
+              "text": "",
+              "chain": [
+                "Use Conquest for Kosovo",
+                "Call Austria with a promise of land"
+              ],
+              "note": "Plan to give Austria land if it stays in the war.",
+              "date": "Mar 1496",
+              "t": 1227,
+              "wait": false
+            },
+            {
+              "who": "If Austria leaves",
+              "text": "Use the loans to hire mercenaries",
+              "chain": [],
+              "note": "Austria made a separate peace. Venice still had about 40,000 troops.",
+              "date": "May 1499",
+              "t": 1247,
+              "wait": false
+            },
+            {
+              "who": "Naxos",
+              "text": "Trap the Venetian army on Naxos with the fleet",
+              "chain": [],
+              "note": "His attempt to wipe the trapped army failed, and Venice beat his navy. Keep the blockade while it holds.",
+              "date": "May 1500",
+              "t": 1257,
+              "wait": false
+            },
+            {
+              "who": "Ottoman truce",
+              "text": "Finish the Venetian war before turning back to the Ottomans",
+              "chain": [],
+              "note": "The truce expired while the fleet was tied up at Naxos.",
+              "date": "Jul 1502",
+              "t": 1265,
+              "wait": false
+            },
+            {
+              "who": "Ideas",
+              "text": "Finish Religious",
+              "chain": [],
+              "note": "",
+              "date": "Jan 1506",
+              "t": 1277,
+              "wait": false
+            },
+            {
+              "who": "Peace",
+              "text": "",
+              "chain": [
+                "Take the gold mine in Kosovo",
+                "Take Zeta and Cattaro",
+                "Take Corfu, Crete, Negroponte and Naxos",
+                "Add war reparations and 76.4 ducats"
+              ],
+              "note": "The final offer shows 50.1 aggressive expansion.",
+              "date": "26 Jun 1506",
+              "t": 1279,
+              "wait": false
+            },
+            {
+              "who": "Naval doctrine",
+              "text": "Pick the galley combat ability bonus",
+              "chain": [],
+              "note": "",
+              "date": "Jun 1506",
+              "t": 1285,
+              "wait": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Finish the Ottomans",
+      "era": "Nov 1506 to Aug 1510",
+      "jump": "1506",
+      "intro": "The Mamluks have warned you. If they attack the Ottomans themselves, check the declaration screen before their war ends.",
+      "loadout": {
+        "tech": 8,
+        "note": "",
+        "have": [
+          "Byzantium integrated",
+          "Quantity and Religious complete",
+          "Galley combat doctrine"
+        ]
+      },
+      "groups": [
+        {
+          "name": "In order",
+          "ordered": true,
+          "steps": [
+            {
+              "who": "Bulgaria",
+              "text": "Complete diplomatic annexation",
+              "chain": [],
+              "note": "",
+              "date": "Nov 1506",
+              "t": 1287,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "the Mamluks to attack the Ottomans while their warning is active",
+              "chain": [],
+              "note": "They can't defend the Ottomans against you while fighting them. The warning could matter again as soon as they make peace.",
+              "date": "Mar 1508",
+              "t": 1290,
+              "wait": true
+            },
+            {
+              "who": "War goal",
+              "text": "",
+              "chain": [
+                "Check the Mamluk war goal and claims",
+                "Pick a reachable province outside their claims",
+                "Confirm the Mamluks won't defend the Ottomans"
+              ],
+              "note": "He picks Hüdavendigar so the Mamluks are less likely to take it.",
+              "date": "May 1508",
+              "t": 1315,
+              "wait": false
+            },
+            {
+              "who": "Declare",
+              "text": "Use Conquest for Hüdavendigar before the Mamluks make peace",
+              "chain": [],
+              "note": "",
+              "date": "May 1508",
+              "t": 1322,
+              "wait": false
+            },
+            {
+              "who": "",
+              "text": "the Mamluks to make peace if they beat you to the siege",
+              "chain": [],
+              "note": "They took every Ottoman province except Hüdavendigar. Check what remains accessible in your run.",
+              "date": "Aug 1508",
+              "t": 1325,
+              "wait": true
+            },
+            {
+              "who": "Last siege",
+              "text": "Occupy Hüdavendigar once the Mamluks leave",
+              "chain": [],
+              "note": "The one-province finish depends on what the Mamluks take.",
+              "date": "Jan 1509",
+              "t": 1352,
+              "wait": false
+            },
+            {
+              "who": "Peace",
+              "text": "",
+              "chain": [
+                "Fully annex the Ottomans",
+                "Take 35 ducats"
+              ],
+              "note": "The peace screen shows 23.7 aggressive expansion.",
+              "date": "7 May 1510",
+              "t": 1367,
+              "wait": false
+            },
+            {
+              "who": "After the peace",
+              "text": "",
+              "chain": [
+                "Core Hüdavendigar",
+                "If you took Kosovo, develop the gold mine to 10 production"
+              ],
+              "note": "He ends at 4 tax, 10 production and 5 manpower in Kosovo.",
+              "date": "Aug 1510",
+              "t": 1377,
+              "wait": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1511 benchmarks",
+      "era": "20 May 1511",
+      "jump": "1511",
+      "intro": "The Ottomans are gone, but the army has no manpower reserves and the budget still depends on reparations.",
+      "loadout": {
+        "tech": 0,
+        "note": "",
+        "have": []
+      },
+      "groups": [
+        {
+          "name": "",
+          "ordered": false,
+          "steps": [
+            {
+              "who": "Map",
+              "text": "The Knights hold Constantinople, Greece, Bulgaria and a foothold in western Anatolia",
+              "chain": [],
+              "note": "The Mamluks hold most of the remaining Anatolian land.",
+              "date": "May 1511",
+              "t": 1451,
+              "wait": false
+            },
+            {
+              "who": "Budget",
+              "text": "27.80 ducats in monthly income and a balance of −0.13",
+              "chain": [],
+              "note": "Gold brings in 3.50 a month and war reparations bring in 5.45.",
+              "date": "May 1511",
+              "t": 1461,
+              "wait": false
+            },
+            {
+              "who": "Army and navy",
+              "text": "About 32,000 troops, no reserve manpower and 25 ships",
+              "chain": [],
+              "note": "The army is still recovering from Venice.",
+              "date": "May 1511",
+              "t": 1465,
+              "wait": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
